@@ -1,0 +1,100 @@
+# Python bytecode and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# FIM Tool Generated Files (runtime artifacts)
+baseline.json
+test_baseline.json
+*.baseline
+*.baseline.json
+fim_monitor.log
+fim_monitor.log.*
+fim_report.txt
+fim_report_*.txt
+
+# Test artifacts
+test_files/
+test_files_backup/
+temp_*
+tmp_*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.log
+
+# Sensitive files (should never be committed)
+*.key
+*.pem
+*.cert
+secrets.json
+credentials.json
+.env
+.env.local
+.env.*.local
+
+# Project specific
+__pycache__/
+*.egg-info
+.Python
+
+# Documentation build files
+docs/_build/
+site/
+
+# Backup files
+*.backup
+*.old
+*.orig
+
+# Windows specific
+*.exe
+*.dll
+*.so
